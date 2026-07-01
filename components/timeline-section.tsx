@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { SectionHeading } from '@/components/section-heading';
-import { timeline } from '@/lib/wedding-data';
+import { timeline } from '@/lib/wedding-config';
 
 export function TimelineSection() {
   return (

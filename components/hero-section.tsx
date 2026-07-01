@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { CountdownTimer } from '@/components/countdown-timer';
-import { weddingConfig } from '@/lib/wedding-data';
+import { weddingConfig } from '@/lib/wedding-config';
 
 export function HeroSection() {
   return (

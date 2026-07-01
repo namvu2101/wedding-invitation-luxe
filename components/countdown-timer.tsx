@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { weddingConfig } from '@/lib/wedding-data';
+import { weddingConfig } from '@/lib/wedding-config';
 
 function getTimeLeft() {
   const target = new Date(weddingConfig.weddingDate).getTime();

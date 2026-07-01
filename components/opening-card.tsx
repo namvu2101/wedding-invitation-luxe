@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useMusic } from '@/components/music-provider';
-import { weddingConfig } from '@/lib/wedding-data';
+import { weddingConfig } from '@/lib/wedding-config';
 
 export function OpeningCard() {
   const router = useRouter();

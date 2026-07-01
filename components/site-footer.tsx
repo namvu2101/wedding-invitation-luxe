@@ -1,4 +1,4 @@
-import { weddingConfig } from '@/lib/wedding-data';
+import { weddingConfig } from '@/lib/wedding-config';
 
 export function SiteFooter() {
   return (

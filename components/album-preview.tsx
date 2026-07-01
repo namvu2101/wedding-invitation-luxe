@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { SectionHeading } from '@/components/section-heading';
-import { albumImages } from '@/lib/wedding-data';
+import { albumImages } from '@/lib/wedding-config';
 
 export function AlbumPreview() {
   const preview = albumImages.slice(0, 5);

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { SectionHeading } from '@/components/section-heading';
-import { couple, weddingConfig } from '@/lib/wedding-data';
+import { couple, weddingConfig } from '@/lib/wedding-config';
 
 export function CoupleSection() {
   const people = [couple.bride, couple.groom];

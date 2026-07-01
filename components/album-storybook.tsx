@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useMemo, useState } from 'react';
-import { albumImages, weddingConfig } from '@/lib/wedding-data';
+import { albumImages, weddingConfig } from '@/lib/wedding-config';
 
 function clampIndex(value: number) {
   if (Number.isNaN(value)) return 0;

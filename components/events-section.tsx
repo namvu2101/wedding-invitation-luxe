@@ -1,5 +1,5 @@
 import { SectionHeading } from '@/components/section-heading';
-import { dressCodes, events } from '@/lib/wedding-data';
+import { dressCodes, events } from '@/lib/wedding-config';
 
 export function EventsSection() {
   return (
