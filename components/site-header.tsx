@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { weddingConfig } from '@/lib/wedding-data';
+import { weddingConfig } from '@/lib/wedding-config';
 
 const navItems = [
   { label: 'Thiệp', href: '/invitation#top' },
