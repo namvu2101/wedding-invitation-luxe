@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { SectionHeading } from '@/components/section-heading';
-import { bankQrList } from '@/lib/wedding-config';
+import { bankQrList } from '@/lib/wedding-data';
 
 export function QrSection() {
   return (
