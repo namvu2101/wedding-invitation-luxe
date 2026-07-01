@@ -15,9 +15,12 @@ function getTimeLeft() {
 }
 
 export function CountdownTimer() {
-  const [timeLeft, setTimeLeft] = useState(getTimeLeft());
+  const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    setMounted(true);
+    setTimeLeft(getTimeLeft());
     const timer = window.setInterval(() => setTimeLeft(getTimeLeft()), 1000);
     return () => window.clearInterval(timer);
   }, []);
@@ -31,6 +34,19 @@ export function CountdownTimer() {
     ],
     [timeLeft]
   );
+
+  if (!mounted) {
+    return (
+      <div className="grid grid-cols-4 gap-2 rounded-[2rem] border border-white/70 bg-white/58 p-2 shadow-soft backdrop-blur md:gap-3">
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="rounded-[1.35rem] bg-porcelain/80 px-3 py-4 text-center">
+            <div className="font-display text-3xl leading-none text-plum md:text-5xl">--</div>
+            <div className="mt-1 text-[10px] font-bold uppercase tracking-[0.24em] text-ink/45">&nbsp;</div>
+          </div>
+        ))}
+      </div>
+    );
+  }
 
   return (
     <div className="grid grid-cols-4 gap-2 rounded-[2rem] border border-white/70 bg-white/58 p-2 shadow-soft backdrop-blur md:gap-3">
